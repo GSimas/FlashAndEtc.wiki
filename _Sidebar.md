@@ -26,3 +26,7 @@ This is a custom Sidebar
 
 "Simplicity is the ultimate Sofistication"
 Leonardo da Vinci
+
+
+
+Understand at your own risk
