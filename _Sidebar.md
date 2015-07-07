@@ -16,10 +16,13 @@ This is a custom Sidebar
 ~~}~~
 
 
+~~trace("Hello World!");~~
 
-    trace("Hello World!");
+     PRINT "Hello World!"
 
+     END
 
+     (BASIC)
 
 
 
